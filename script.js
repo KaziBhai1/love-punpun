@@ -180,7 +180,7 @@ const finalImageContainer = document.getElementById('finalImageContainer');
 const confirmationSteps = [
     { question: "Are you sure Punpun? 🥺", buttonText: "Yes", buttonType: "yes" },
     { question: "Really sure Punpun? 💔", buttonText: "Yes", buttonType: "yes" },
-    { question: "Will you reconsider Puppun Islam? 🙏", buttonText: "No", buttonType: "no" },
+    { question: "Will you reconsider Punpun Islam? 🙏", buttonText: "No", buttonType: "no" },
     { question: "Are you confident? 😢", buttonText: "Yes", buttonType: "yes" },
     { question: "100% sure Gungun??? 😭", buttonText: "Yes", buttonType: "yes" },
     { question: "Won't you think again Gungun? 💕", buttonText: "No", buttonType: "no" },
