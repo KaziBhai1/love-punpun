@@ -178,16 +178,16 @@ const finalImageContainer = document.getElementById('finalImageContainer');
 
 // Questions with their button types
 const confirmationSteps = [
-    { question: "Are you sure? 🥺", buttonText: "Yes", buttonType: "yes" },
-    { question: "Really sure? 💔", buttonText: "Yes", buttonType: "yes" },
-    { question: "Will you reconsider? 🙏", buttonText: "No", buttonType: "no" },
+    { question: "Are you sure Punpun? 🥺", buttonText: "Yes", buttonType: "yes" },
+    { question: "Really sure Punpun? 💔", buttonText: "Yes", buttonType: "yes" },
+    { question: "Will you reconsider Puppun Islam? 🙏", buttonText: "No", buttonType: "no" },
     { question: "Are you confident? 😢", buttonText: "Yes", buttonType: "yes" },
-    { question: "100% sure? 😭", buttonText: "Yes", buttonType: "yes" },
-    { question: "Won't you think again? 💕", buttonText: "No", buttonType: "no" },
+    { question: "100% sure Gungun??? 😭", buttonText: "Yes", buttonType: "yes" },
+    { question: "Won't you think again Gungun? 💕", buttonText: "No", buttonType: "no" },
     { question: "Can you give it another thought? ❤️", buttonText: "No", buttonType: "no" },
-    { question: "Final answer? 😔", buttonText: "Yes", buttonType: "yes" },
+    { question: "Final answer Gungun? 😔", buttonText: "Yes", buttonType: "yes" },
     { question: "Absolutely certain? 🥺", buttonText: "Yes", buttonType: "yes" },
-    { question: "No doubt at all? 💔", buttonText: "Yes", buttonType: "yes" }
+    { question: "No doubt at all Gungun? 💔", buttonText: "Yes", buttonType: "yes" }
 ];
 
 let currentStep = -1;
