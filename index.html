@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Love You Punpun ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- First Page -->
+    <div class="page" id="page1">
+        <div class="container">
+            <!-- Heart blocks that build up -->
+            <div class="blocks-container" id="blocksContainer"></div>
+            
+            <!-- Main message -->
+            <div class="message-container">
+                <h1 class="main-message">I Love You</h1>
+                <h2 class="name">Punpun</h2>
+            </div>
+            
+            <!-- Floating hearts background -->
+            <div class="hearts-background" id="heartsBackground"></div>
+            
+            <!-- Particles -->
+            <div class="particles" id="particles"></div>
+            
+            <!-- Next Button -->
+            <button class="next-button" id="nextButton">Next</button>
+        </div>
+    </div>
+
+    <!-- Second Page -->
+    <div class="page hidden" id="page2">
+        <div class="container">
+            <!-- Question -->
+            <div class="question-container">
+                <h1 class="question">Do you love me too?</h1>
+            </div>
+            
+            <!-- Buttons -->
+            <div class="answer-buttons" id="answerButtons">
+                <button class="yes-button" id="yesButton">Yes ❤️</button>
+                <button class="no-button" id="noButton">No</button>
+            </div>
+            
+            <!-- Final Image (hidden initially) -->
+            <div class="final-image-container hidden" id="finalImageContainer">
+                <img src="images/option.png" alt="Final" class="final-image" id="finalImage">
+            </div>
+            
+            <!-- Punpun Roaming Image -->
+            <img src="images/punpun.png" alt="Punpun" class="roaming-image" id="roamingImage">
+            
+            <!-- Explosion GIF (hidden initially) -->
+            <img src="images/explosion.gif" alt="Explosion" class="explosion-gif" id="explosionGif">
+            
+            <!-- Hearts background for page 2 -->
+            <div class="hearts-background" id="heartsBackground2"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
